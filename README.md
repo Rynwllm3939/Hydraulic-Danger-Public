@@ -5,7 +5,7 @@
 落下する油圧プレスの隙間を見極め、ロボットを生き残らせる2Dアーケードゲームです。左右移動で安全な位置へ向かい、狭い隙間では機体を縮めて回避の余裕を広げます。縮んでいる間はスタミナを消費します。ウェーブを1回しのぐと1点獲得します。
 
 **開発環境**　Unity 2022.3.62f3 / C#  
-**担当**　Stelle（ゲーム設計、プログラム実装、ドット絵制作、動作確認）
+**担当**　Rynwllm3939（ゲーム設計、プログラム実装、ドット絵制作、動作確認）
 
 ![Hydraulic Danger のタイトル画面](docs/screenshots/title-screen.png)
 
@@ -56,4 +56,4 @@
 
 ## クレジット
 
-ゲーム設計・プログラム・工場とロボットのドット絵は Stelle が制作しました。Press Start 2P、Liberation Sans、TextMesh Proの利用条件は [第三者素材のライセンス表記](THIRD-PARTY-NOTICES.md) を参照してください。
+ゲーム設計・プログラム・工場とロボットのドット絵は Rynwllm3939 が制作しました。Press Start 2P、Liberation Sans、TextMesh Proの利用条件は [第三者素材のライセンス表記](THIRD-PARTY-NOTICES.md) を参照してください。

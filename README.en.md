@@ -5,7 +5,7 @@
 Hydraulic Danger is a 2D arcade game about guiding a robot through gaps between falling hydraulic presses. Move into a safe position or squeeze to give yourself more room in a tight gap. Squeezing drains stamina. Each wave you survive earns one point.
 
 **Engine** Unity 2022.3.62f3 / C#  
-**Developer** Stelle — game design, Unity implementation, original pixel art, and gameplay testing.
+**Developer** Rynwllm3939 — game design, Unity implementation, original pixel art, and gameplay testing.
 
 ![Hydraulic Danger title screen](docs/screenshots/title-screen.png)
 
@@ -56,4 +56,4 @@ Explicit run states handle waiting, countdown, gameplay, and the end of a run. S
 
 ## Credits
 
-Stelle created the game design, programming, and factory and robot sprites. See the [third-party notices](THIRD-PARTY-NOTICES.md) for Press Start 2P, Liberation Sans, and TextMesh Pro.
+Rynwllm3939 created the game design, programming, and factory and robot sprites. See the [third-party notices](THIRD-PARTY-NOTICES.md) for Press Start 2P, Liberation Sans, and TextMesh Pro.
