@@ -1,0 +1,54 @@
+# Unity-generated project state and builds
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/[Ee]xported[Oo]bj/
+*BurstDebugInformation_DoNotShip*/
+*BackUpThisFolder_ButDontShipItWithYourGame*/
+
+# IDE and OS files
+/.vs/
+/.vscode/
+/.idea/
+/.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Built deliverables and local secrets
+*.apk
+*.aab
+*.unitypackage
+*.exe
+.env
+.env.*
+*.keystore
+*.jks
+*.pfx
+*.p12
+*.pem
+
+# This edition tracks only its generated silent clip
+*.[mM][pP]3
+*.[mM][pP]3.meta
+/Assets/Audio/*
+!/Assets/Audio/Silence.wav
+!/Assets/Audio/Silence.wav.meta
